@@ -1,0 +1,10 @@
+total_time: 14.0
+boundary_buffer: 0.1
+max_centric_acceleration_limit: 10.0
+point_extension: 0.0
+lowest_speed: 4.75
+static_obs_nudge_speed_ratio: 0.1
+dynamic_obs_nudge_speed_ratio: 0.5
+enable_nudge_slowdown: true
+lane_change_obstacle_nudge_l_buffer: 0.5
+max_trajectory_len: 50000.0
